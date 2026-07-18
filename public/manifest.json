@@ -1,6 +1,10 @@
 {
-  "short_name": "React App",
-  "name": "Create React App Sample",
+  "short_name": "AD",
+  "name": "Admin Dashboard",
+  "description": "Admin Dashboard",
+  "lang": "en-US",
+  "dir": "ltr",
+  "orientation": "portrait",
   "icons": [
     {
       "src": "favicon.ico",
